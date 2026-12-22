@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="284" viewBox="0 0 900 284">
+<style>text{font:18px monospace;fill:#25354a}.bar{fill:#087d80}@media(prefers-color-scheme:dark){text{fill:#dce7f3}.bar{fill:#5eead4}}</style>
+<text x="20" y="30">Primary languages · public repositories excluding forks</text>
+<text x="20" y="70">Go</text>
+<rect x="200" y="55" width="600" height="16" rx="5" fill="#8095ad" opacity=".16"/>
+<rect class="bar" x="200" y="55" width="600.0" height="16" rx="5"/>
+<text x="875" y="70" text-anchor="end">138</text>
+<text x="20" y="106">Python</text>
+<rect x="200" y="91" width="600" height="16" rx="5" fill="#8095ad" opacity=".16"/>
+<rect class="bar" x="200" y="91" width="426.09" height="16" rx="5"/>
+<text x="875" y="106" text-anchor="end">98</text>
+<text x="20" y="142">JavaScript</text>
+<rect x="200" y="127" width="600" height="16" rx="5" fill="#8095ad" opacity=".16"/>
+<rect class="bar" x="200" y="127" width="204.35" height="16" rx="5"/>
+<text x="875" y="142" text-anchor="end">47</text>
+<text x="20" y="178">Rust</text>
+<rect x="200" y="163" width="600" height="16" rx="5" fill="#8095ad" opacity=".16"/>
+<rect class="bar" x="200" y="163" width="56.52" height="16" rx="5"/>
+<text x="875" y="178" text-anchor="end">13</text>
+<text x="20" y="214">Shell</text>
+<rect x="200" y="199" width="600" height="16" rx="5" fill="#8095ad" opacity=".16"/>
+<rect class="bar" x="200" y="199" width="21.74" height="16" rx="5"/>
+<text x="875" y="214" text-anchor="end">5</text>
+<text x="20" y="250">C#</text>
+<rect x="200" y="235" width="600" height="16" rx="5" fill="#8095ad" opacity=".16"/>
+<rect class="bar" x="200" y="235" width="17.39" height="16" rx="5"/>
+<text x="875" y="250" text-anchor="end">4</text>
+</svg>
