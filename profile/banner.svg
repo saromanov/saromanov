@@ -1,16 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 166" width="900" height="166">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="196" viewBox="0 0 900 196">
   <title>Sergey Romanov — Go, Rust, Python</title>
-  <rect width="900" height="166" fill="#101925" rx="14"/>
-  <g fill="#5eead4">
-    <circle cx="30" cy="24" r="5"/>
-    <circle cx="48" cy="24" r="5" opacity=".65"/>
-    <circle cx="66" cy="24" r="5" opacity=".35"/>
-  </g>
-  <path d="M0 46H900" stroke="#29394b"/>
-  <g font-family="ui-monospace, monospace">
-    <text x="450" y="30" font-size="16" text-anchor="middle" fill="#abc0d5">saromanov@github ~</text>
-    <text x="28" y="103" font-size="40" font-weight="bold" fill="#f1f5f9"><tspan fill="#5eead4">$</tspan> Sergey Romanov</text>
-    <text x="30" y="140" font-size="19" fill="#abc0d5">Go  /  Rust  /  Python</text>
-    <text x="855" y="119" text-anchor="end" font-size="72" font-weight="bold" fill="#5eead4">&gt;_</text>
+  <defs>
+    <linearGradient id="sea" x2="1" y2=".3">
+      <stop stop-color="#06182d"/>
+      <stop offset="1" stop-color="#073c57"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#88dafa" opacity=".14"/>
+    </pattern>
+    <clipPath id="frame"><rect width="900" height="196" rx="8"/></clipPath>
+    <path id="contour" d="M-166 40C-149-31-80-17-63-75S-4-145 45-105S65-52 126-40S196 50 130 63S68 144 5 103S-190 154-166 40Z"/>
+    <g id="band">
+      <use xlink:href="#contour"/>
+      <use xlink:href="#contour" transform="scale(.95) rotate(1)" opacity=".7"/>
+      <use xlink:href="#contour" transform="scale(.9) rotate(2)" opacity=".55"/>
+      <use xlink:href="#contour" transform="scale(.85) rotate(3)" opacity=".45"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="900" height="196" fill="url(#sea)"/>
+    <rect width="900" height="196" fill="url(#grid)"/>
+    <g transform="translate(735 86)" fill="none" stroke="#58e2ec" stroke-width=".8">
+      <use xlink:href="#band" transform="scale(1.7) rotate(-12)" opacity=".45"/>
+      <use xlink:href="#band" transform="scale(1.36) rotate(-8)" opacity=".65"/>
+      <use xlink:href="#band" transform="scale(1.09) rotate(-4)"/>
+      <use xlink:href="#band" transform="scale(.87)"/>
+      <use xlink:href="#band" transform="scale(.7) rotate(4)"/>
+      <use xlink:href="#band" transform="scale(.56) rotate(8)"/>
+      <use xlink:href="#band" transform="scale(.45) rotate(12)"/>
+      <circle r="14" stroke="#fff"/>
+      <circle r="4" fill="#fff"/>
+      <path d="M-25 0H-9M9 0H25M0-25V-9M0 9V25" stroke="#fff"/>
+    </g>
+    <g font-family="monospace" font-size="17" fill="#79e6f4">
+      <text x="40" y="46" letter-spacing="2">@saromanov</text>
+      <text x="37" y="114" font-family="Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-2" fill="#f3fbff">Sergey Romanov</text>
+      <text x="40" y="157" fill="#c1dfed">Go  ·  Rust  ·  Python</text>
+    </g>
   </g>
 </svg>
