@@ -4,7 +4,29 @@ Go / Rust / Python engineer. I build developer tools: fast CLIs, observability
 plumbing, and local-first tooling for AI agents. I like tools that finish
 before the shell prompt returns.
 
-![Top six primary languages by public repository count, excluding forks](profile/languages.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saromanov/saromanov/readme-studio/stats-dark.svg">
+  <img width="100%" alt="GitHub contributions, streaks, stars and followers" src="https://raw.githubusercontent.com/saromanov/saromanov/readme-studio/stats-light.svg">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saromanov/saromanov/readme-studio/contrib-dark.svg">
+  <img width="100%" alt="Daily and weekly contributions over the past year" src="https://raw.githubusercontent.com/saromanov/saromanov/readme-studio/contrib-light.svg">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saromanov/saromanov/readme-studio/pulse-dark.svg">
+  <img width="100%" alt="Activity over the last 90 days" src="https://raw.githubusercontent.com/saromanov/saromanov/readme-studio/pulse-light.svg">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saromanov/saromanov/readme-studio/languages-dark.svg">
+  <img width="49%" alt="Language distribution" src="https://raw.githubusercontent.com/saromanov/saromanov/readme-studio/languages-light.svg">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saromanov/saromanov/readme-studio/rhythm-dark.svg">
+  <img width="49%" alt="Activity by hour and weekday" src="https://raw.githubusercontent.com/saromanov/saromanov/readme-studio/rhythm-light.svg">
+</picture>
 
 ## Featured
 
@@ -57,7 +79,29 @@ hook for logrus and slog ·
 
 [All repositories](https://github.com/saromanov?tab=repositories)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saromanov/saromanov/readme-studio/stack-dark.svg">
+  <img width="100%" alt="Go, Rust, Python, SQLite, Redis, RabbitMQ, Linux, Git and GitHub Actions" src="https://raw.githubusercontent.com/saromanov/saromanov/readme-studio/stack-light.svg">
+</picture>
+
+![Top six primary languages by public repository count, excluding forks](profile/languages.svg)
+
 ## GitHub activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saromanov/saromanov/readme-studio/journey-dark.svg">
+  <img width="100%" alt="Eight years of GitHub activity" src="https://raw.githubusercontent.com/saromanov/saromanov/readme-studio/journey-light.svg">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saromanov/saromanov/readme-studio/board-dark.svg">
+  <img width="100%" alt="Latest public events" src="https://raw.githubusercontent.com/saromanov/saromanov/readme-studio/board-light.svg">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saromanov/saromanov/readme-studio/skyline-dark.gif">
+  <img width="100%" alt="Rotating 3D contribution calendar" src="https://raw.githubusercontent.com/saromanov/saromanov/readme-studio/skyline-light.gif">
+</picture>
 
 <p align="center">
   <img src="profile/metrics.svg" alt="GitHub statistics, contributions over the past year and commit streaks">
