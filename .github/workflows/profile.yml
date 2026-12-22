@@ -17,20 +17,27 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             profile/snake.svg?color_snake=#007d87
             profile/snake-dark.svg?palette=github-dark&color_snake=#5eead4
-      - name: Publish contribution animations
+      - name: Count primary languages across public source repositories
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          git add profile/snake*.svg
+          gh api --paginate '/users/saromanov/repos?per_page=100&type=owner' \
+            --jq '.[] | select(.fork == false and .language != null) | .language' > "$RUNNER_TEMP/languages"
+          python3 .github/languages.py < "$RUNNER_TEMP/languages"
+      - name: Publish languages and contribution animations
+        run: |
+          git add profile/snake*.svg profile/languages.svg
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git commit -m "Refresh contribution animations"
+            git commit -m "Refresh languages and contribution animations"
             git push
           fi
       - uses: lowlighter/metrics@latest
@@ -38,10 +45,8 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           user: ${{ github.repository_owner }}
           filename: profile/metrics.svg
-          base: header, repositories
+          base: header
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
-          plugin_languages: yes
-          plugin_languages_limit: 6
           config_timezone: Asia/Yekaterinburg
           plugins_errors_fatal: yes
