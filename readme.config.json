@@ -1,0 +1,199 @@
+{
+  "$schema": "https://readme.niessen.dev/schema.json",
+  "version": 1,
+  "kind": "profile",
+  "profile": {
+    "login": "saromanov",
+    "links": []
+  },
+  "theme": {
+    "preset": "crimson",
+    "overrides": {},
+    "font": "jetbrains-mono",
+    "headingFont": "jetbrains-mono",
+    "radius": 12,
+    "border": 1,
+    "texture": "dots",
+    "motion": "full",
+    "surface": false
+  },
+  "layout": [
+    {
+      "id": "stats-row",
+      "align": "center",
+      "blocks": [
+        {
+          "id": "stats",
+          "type": "stats",
+          "options": {
+            "label": "GitHub · public activity",
+            "tiles": [
+              "year",
+              "allTime",
+              "current",
+              "longest",
+              "stars",
+              "followers"
+            ],
+            "ring": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "contrib-row",
+      "align": "center",
+      "blocks": [
+        {
+          "id": "contrib",
+          "type": "contrib",
+          "options": {
+            "label": "Contributions · last 12 months",
+            "shape": "rounded",
+            "weekly": true,
+            "callout": true,
+            "beam": true,
+            "legend": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "pulse-row",
+      "align": "center",
+      "blocks": [
+        {
+          "id": "pulse",
+          "type": "pulse",
+          "options": {
+            "days": "90",
+            "label": "Activity · last {days} days",
+            "bpm": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "skyline-row",
+      "align": "center",
+      "blocks": [
+        {
+          "id": "skyline",
+          "type": "skyline",
+          "options": {
+            "label": "Contribution skyline · last 12 months",
+            "rotation": "spin",
+            "frameRate": "smooth",
+            "color": "heat"
+          }
+        }
+      ]
+    },
+    {
+      "id": "stack-row",
+      "align": "center",
+      "blocks": [
+        {
+          "id": "stack",
+          "type": "stack",
+          "options": {
+            "label": "Tools & technologies",
+            "emblem": "github",
+            "legend": true,
+            "rings": [
+              {
+                "label": "LANGUAGES",
+                "icons": [
+                  "go",
+                  "rust",
+                  "python"
+                ]
+              },
+              {
+                "label": "DATA",
+                "icons": [
+                  "sqlite",
+                  "redis",
+                  "rabbitmq"
+                ]
+              },
+              {
+                "label": "TOOLING",
+                "icons": [
+                  "linux",
+                  "git",
+                  "githubactions"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "languages-row",
+      "align": "center",
+      "blocks": [
+        {
+          "id": "languages",
+          "type": "languages",
+          "options": {
+            "label": "Languages",
+            "max": 6,
+            "style": "donut",
+            "hide": []
+          }
+        },
+        {
+          "id": "rhythm",
+          "type": "rhythm",
+          "options": {
+            "label": "Coding rhythm",
+            "weekdays": true,
+            "summary": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "journey-row",
+      "align": "center",
+      "blocks": [
+        {
+          "id": "journey",
+          "type": "journey",
+          "options": {
+            "label": "GitHub history",
+            "mode": "both",
+            "years": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "board-row",
+      "align": "center",
+      "blocks": [
+        {
+          "id": "board",
+          "type": "board",
+          "options": {
+            "title": "Recent activity",
+            "rows": 6,
+            "clock": true,
+            "flaps": true
+          }
+        }
+      ]
+    }
+  ],
+  "output": {
+    "branch": "readme-studio",
+    "modes": [
+      "dark",
+      "light"
+    ],
+    "repository": "saromanov/saromanov",
+    "schedule": "17 2 * * *"
+  }
+}

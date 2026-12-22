@@ -5,7 +5,7 @@ on:
     - cron: '17 2 * * *'
   push:
     branches: [master]
-    paths: ['.github/workflows/profile.yml']
+    paths: ['.github/workflows/profile.yml', 'readme.config.json']
 
 permissions:
   contents: write
@@ -13,6 +13,16 @@ permissions:
 concurrency: profile-graphics
 
 jobs:
+  studio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - uses: DavidNiessen/readme-studio@41bdc6bfcdb0b0782dbdbdb9b38b0775e16767ce
+        with:
+          commit-readme: 'false'
+          asset-branch: readme-studio
+
   generate:
     runs-on: ubuntu-latest
     timeout-minutes: 15
