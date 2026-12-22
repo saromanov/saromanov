@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 166" width="900" height="166">
+  <title>Sergey Romanov — Go, Rust, Python</title>
+  <rect width="900" height="166" fill="#101925" rx="14"/>
+  <g fill="#5eead4">
+    <circle cx="30" cy="24" r="5"/>
+    <circle cx="48" cy="24" r="5" opacity=".65"/>
+    <circle cx="66" cy="24" r="5" opacity=".35"/>
+  </g>
+  <path d="M0 46H900" stroke="#29394b"/>
+  <g font-family="ui-monospace, monospace">
+    <text x="450" y="30" font-size="16" text-anchor="middle" fill="#abc0d5">saromanov@github ~</text>
+    <text x="28" y="103" font-size="40" font-weight="bold" fill="#f1f5f9"><tspan fill="#5eead4">$</tspan> Sergey Romanov</text>
+    <text x="30" y="140" font-size="19" fill="#abc0d5">Go  /  Rust  /  Python</text>
+    <text x="855" y="119" text-anchor="end" font-size="72" font-weight="bold" fill="#5eead4">&gt;_</text>
+  </g>
+</svg>

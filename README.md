@@ -1,16 +1,17 @@
-# Sergey Romanov
+![Sergey Romanov — Go, Rust, Python](profile/banner.svg)
 
 Go / Rust / Python engineer. I build developer tools: fast CLIs, observability
 plumbing, and local-first tooling for AI agents. I like tools that finish
 before the shell prompt returns.
 
-[openfd](https://github.com/saromanov/openfd) ·
-[godownload](https://github.com/saromanov/godownload) ·
-[virtudoc](https://github.com/saromanov/virtudoc) ·
-[rabbitmq-clue](https://github.com/saromanov/rabbitmq-clue) ·
-[all repositories](https://github.com/saromanov?tab=repositories)
+![Top six primary languages by public repository count, excluding forks](profile/languages.svg)
 
 ## Featured
+
+| Systems & networking | Developer tools |
+| --- | --- |
+| [**openfd**](https://github.com/saromanov/openfd) · Rust<br>Inspect Linux file descriptors | [**virtudoc**](https://github.com/saromanov/virtudoc) · Python<br>Search local docs from AI agents |
+| [**godownload**](https://github.com/saromanov/godownload) · Go<br>Resume parallel transfers | [**rabbitmq-clue**](https://github.com/saromanov/rabbitmq-clue) · Go<br>Inspect queues and replay messages |
 
 ### [openfd](https://github.com/saromanov/openfd) — `lsof` that answers instantly
 
@@ -53,6 +54,19 @@ they hit an agent context window ·
 [logrus-loki-hook](https://github.com/saromanov/logrus-loki-hook) — reliable Loki
 hook for logrus and slog ·
 [goemits](https://github.com/saromanov/goemits) — Redis Streams event emitter
+
+[All repositories](https://github.com/saromanov?tab=repositories)
+
+## GitHub activity
+
+<p align="center">
+  <img src="profile/metrics.svg" alt="GitHub statistics, contributions over the past year and commit streaks">
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/snake-dark.svg">
+  <img src="profile/snake.svg" alt="Snake tracing my GitHub contribution calendar">
+</picture>
 
 ## Contact
 
