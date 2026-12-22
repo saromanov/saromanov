@@ -7,15 +7,15 @@
     "links": []
   },
   "theme": {
-    "preset": "crimson",
+    "preset": "ocean",
     "overrides": {},
-    "font": "jetbrains-mono",
-    "headingFont": "jetbrains-mono",
-    "radius": 12,
+    "font": "ibm-plex-mono",
+    "headingFont": "space-grotesk",
+    "radius": 6,
     "border": 1,
-    "texture": "dots",
+    "texture": "grid",
     "motion": "full",
-    "surface": false
+    "surface": true
   },
   "layout": [
     {
@@ -49,10 +49,10 @@
           "type": "contrib",
           "options": {
             "label": "Contributions · last 12 months",
-            "shape": "rounded",
+            "shape": "circle",
             "weekly": true,
             "callout": true,
-            "beam": true,
+            "beam": false,
             "legend": true
           }
         }
@@ -84,7 +84,7 @@
             "label": "Contribution skyline · last 12 months",
             "rotation": "spin",
             "frameRate": "smooth",
-            "color": "heat"
+            "color": "accent"
           }
         }
       ]
@@ -140,7 +140,7 @@
           "options": {
             "label": "Languages",
             "max": 6,
-            "style": "donut",
+            "style": "bars",
             "hide": []
           }
         },
@@ -181,7 +181,7 @@
             "title": "Recent activity",
             "rows": 6,
             "clock": true,
-            "flaps": true
+            "flaps": false
           }
         }
       ]
