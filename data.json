@@ -1,0 +1,3907 @@
+{
+  "login": "saromanov",
+  "name": "Sergey Romanov",
+  "createdAt": "2014-04-26T13:44:56Z",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/7413968?u=e709f4b682800b9eaf3d65285a3b4df04ace7c54&v=4",
+  "bio": "Go / Rust / Python engineer focused on Golang, CLI tooling and AI Agents. Love creating something that does not exist yet.",
+  "company": "",
+  "location": "",
+  "blog": "",
+  "followers": 35,
+  "following": 16,
+  "repoCount": 353,
+  "weeks": [
+    [
+      {
+        "date": "2025-12-21",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2025-12-22",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2025-12-23",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2025-12-24",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2025-12-25",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2025-12-26",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2025-12-27",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2025-12-28",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2025-12-29",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2025-12-30",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2025-12-31",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-01-01",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-01-02",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-01-03",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-01-04",
+        "count": 1,
+        "level": 1,
+        "weekday": 0
+      },
+      {
+        "date": "2026-01-05",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-01-06",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-01-07",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-01-08",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-01-09",
+        "count": 1,
+        "level": 1,
+        "weekday": 5
+      },
+      {
+        "date": "2026-01-10",
+        "count": 2,
+        "level": 1,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-01-11",
+        "count": 1,
+        "level": 1,
+        "weekday": 0
+      },
+      {
+        "date": "2026-01-12",
+        "count": 1,
+        "level": 1,
+        "weekday": 1
+      },
+      {
+        "date": "2026-01-13",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-01-14",
+        "count": 1,
+        "level": 1,
+        "weekday": 3
+      },
+      {
+        "date": "2026-01-15",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-01-16",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-01-17",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-01-18",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-01-19",
+        "count": 1,
+        "level": 1,
+        "weekday": 1
+      },
+      {
+        "date": "2026-01-20",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-01-21",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-01-22",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-01-23",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-01-24",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-01-25",
+        "count": 1,
+        "level": 1,
+        "weekday": 0
+      },
+      {
+        "date": "2026-01-26",
+        "count": 1,
+        "level": 1,
+        "weekday": 1
+      },
+      {
+        "date": "2026-01-27",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-01-28",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-01-29",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-01-30",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-01-31",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-02-01",
+        "count": 2,
+        "level": 1,
+        "weekday": 0
+      },
+      {
+        "date": "2026-02-02",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-02-03",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-02-04",
+        "count": 1,
+        "level": 1,
+        "weekday": 3
+      },
+      {
+        "date": "2026-02-05",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-02-06",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-02-07",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-02-08",
+        "count": 1,
+        "level": 1,
+        "weekday": 0
+      },
+      {
+        "date": "2026-02-09",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-02-10",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-02-11",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-02-12",
+        "count": 1,
+        "level": 1,
+        "weekday": 4
+      },
+      {
+        "date": "2026-02-13",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-02-14",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-02-15",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-02-16",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-02-17",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-02-18",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-02-19",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-02-20",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-02-21",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-02-22",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-02-23",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-02-24",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-02-25",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-02-26",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-02-27",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-02-28",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-03-01",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-03-02",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-03-03",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-03-04",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-03-05",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-03-06",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-03-07",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-03-08",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-03-09",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-03-10",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-03-11",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-03-12",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-03-13",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-03-14",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-03-15",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-03-16",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-03-17",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-03-18",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-03-19",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-03-20",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-03-21",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-03-22",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-03-23",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-03-24",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-03-25",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-03-26",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-03-27",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-03-28",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-03-29",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-03-30",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-03-31",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-04-01",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-04-02",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-04-03",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-04-04",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-04-05",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-04-06",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-04-07",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-04-08",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-04-09",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-04-10",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-04-11",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-04-12",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-04-13",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-04-14",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-04-15",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-04-16",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-04-17",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-04-18",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-04-19",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-04-20",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-04-21",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-04-22",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-04-23",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-04-24",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-04-25",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-04-26",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-04-27",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-04-28",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-04-29",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-04-30",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-05-01",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-05-02",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-05-03",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-05-04",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-05-05",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-05-06",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-05-07",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-05-08",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-05-09",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-05-10",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-05-11",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-05-12",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-05-13",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-05-14",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-05-15",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-05-16",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-05-17",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-05-18",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-05-19",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-05-20",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-05-21",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-05-22",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-05-23",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-05-24",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-05-25",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-05-26",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-05-27",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-05-28",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-05-29",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-05-30",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-05-31",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-06-01",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-06-02",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-06-03",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-06-04",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-06-05",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-06-06",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-06-07",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-06-08",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-06-09",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-06-10",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-06-11",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-06-12",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-06-13",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-06-14",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-06-15",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-06-16",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-06-17",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-06-18",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-06-19",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-06-20",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-06-21",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-06-22",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-06-23",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-06-24",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-06-25",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-06-26",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-06-27",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-06-28",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-06-29",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-06-30",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-07-01",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-07-02",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-07-03",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-07-04",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-07-05",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-07-06",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-07-07",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-07-08",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-07-09",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-07-10",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-07-11",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-07-12",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-07-13",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-07-14",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-07-15",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-07-16",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-07-17",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-07-18",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-07-19",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-07-20",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-07-21",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-07-22",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-07-23",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-07-24",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-07-25",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-07-26",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-07-27",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-07-28",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-07-29",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-07-30",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-07-31",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-08-01",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-08-02",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-08-03",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-08-04",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-08-05",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-08-06",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-08-07",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-08-08",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-08-09",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-08-10",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-08-11",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-08-12",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-08-13",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-08-14",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-08-15",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-08-16",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-08-17",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-08-18",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-08-19",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-08-20",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-08-21",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-08-22",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-08-23",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-08-24",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-08-25",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-08-26",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-08-27",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-08-28",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-08-29",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-08-30",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-08-31",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-09-01",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-09-02",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-09-03",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-09-04",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-09-05",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-09-06",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-09-07",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-09-08",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-09-09",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-09-10",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-09-11",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-09-12",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-09-13",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-09-14",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-09-15",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-09-16",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-09-17",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-09-18",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-09-19",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-09-20",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-09-21",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-09-22",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-09-23",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-09-24",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-09-25",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-09-26",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-09-27",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-09-28",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-09-29",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-09-30",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-10-01",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-10-02",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-10-03",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-10-04",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-10-05",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-10-06",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-10-07",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-10-08",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-10-09",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-10-10",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-10-11",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-10-12",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-10-13",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-10-14",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-10-15",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-10-16",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-10-17",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-10-18",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-10-19",
+        "count": 0,
+        "level": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-10-20",
+        "count": 0,
+        "level": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-10-21",
+        "count": 0,
+        "level": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-10-22",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-10-23",
+        "count": 0,
+        "level": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-10-24",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-10-25",
+        "count": 30,
+        "level": 2,
+        "weekday": 0
+      },
+      {
+        "date": "2026-10-26",
+        "count": 17,
+        "level": 1,
+        "weekday": 1
+      },
+      {
+        "date": "2026-10-27",
+        "count": 11,
+        "level": 1,
+        "weekday": 2
+      },
+      {
+        "date": "2026-10-28",
+        "count": 19,
+        "level": 2,
+        "weekday": 3
+      },
+      {
+        "date": "2026-10-29",
+        "count": 14,
+        "level": 1,
+        "weekday": 4
+      },
+      {
+        "date": "2026-10-30",
+        "count": 10,
+        "level": 1,
+        "weekday": 5
+      },
+      {
+        "date": "2026-10-31",
+        "count": 6,
+        "level": 1,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-11-01",
+        "count": 13,
+        "level": 1,
+        "weekday": 0
+      },
+      {
+        "date": "2026-11-02",
+        "count": 6,
+        "level": 1,
+        "weekday": 1
+      },
+      {
+        "date": "2026-11-03",
+        "count": 7,
+        "level": 1,
+        "weekday": 2
+      },
+      {
+        "date": "2026-11-04",
+        "count": 7,
+        "level": 1,
+        "weekday": 3
+      },
+      {
+        "date": "2026-11-05",
+        "count": 13,
+        "level": 1,
+        "weekday": 4
+      },
+      {
+        "date": "2026-11-06",
+        "count": 11,
+        "level": 1,
+        "weekday": 5
+      },
+      {
+        "date": "2026-11-07",
+        "count": 7,
+        "level": 1,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-11-08",
+        "count": 6,
+        "level": 1,
+        "weekday": 0
+      },
+      {
+        "date": "2026-11-09",
+        "count": 4,
+        "level": 1,
+        "weekday": 1
+      },
+      {
+        "date": "2026-11-10",
+        "count": 32,
+        "level": 2,
+        "weekday": 2
+      },
+      {
+        "date": "2026-11-11",
+        "count": 5,
+        "level": 1,
+        "weekday": 3
+      },
+      {
+        "date": "2026-11-12",
+        "count": 6,
+        "level": 1,
+        "weekday": 4
+      },
+      {
+        "date": "2026-11-13",
+        "count": 28,
+        "level": 2,
+        "weekday": 5
+      },
+      {
+        "date": "2026-11-14",
+        "count": 17,
+        "level": 1,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-11-15",
+        "count": 20,
+        "level": 2,
+        "weekday": 0
+      },
+      {
+        "date": "2026-11-16",
+        "count": 22,
+        "level": 2,
+        "weekday": 1
+      },
+      {
+        "date": "2026-11-17",
+        "count": 14,
+        "level": 1,
+        "weekday": 2
+      },
+      {
+        "date": "2026-11-18",
+        "count": 9,
+        "level": 1,
+        "weekday": 3
+      },
+      {
+        "date": "2026-11-19",
+        "count": 30,
+        "level": 2,
+        "weekday": 4
+      },
+      {
+        "date": "2026-11-20",
+        "count": 22,
+        "level": 2,
+        "weekday": 5
+      },
+      {
+        "date": "2026-11-21",
+        "count": 28,
+        "level": 2,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-11-22",
+        "count": 11,
+        "level": 1,
+        "weekday": 0
+      },
+      {
+        "date": "2026-11-23",
+        "count": 9,
+        "level": 1,
+        "weekday": 1
+      },
+      {
+        "date": "2026-11-24",
+        "count": 22,
+        "level": 2,
+        "weekday": 2
+      },
+      {
+        "date": "2026-11-25",
+        "count": 25,
+        "level": 2,
+        "weekday": 3
+      },
+      {
+        "date": "2026-11-26",
+        "count": 4,
+        "level": 1,
+        "weekday": 4
+      },
+      {
+        "date": "2026-11-27",
+        "count": 8,
+        "level": 1,
+        "weekday": 5
+      },
+      {
+        "date": "2026-11-28",
+        "count": 8,
+        "level": 1,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-11-29",
+        "count": 14,
+        "level": 1,
+        "weekday": 0
+      },
+      {
+        "date": "2026-11-30",
+        "count": 1,
+        "level": 1,
+        "weekday": 1
+      },
+      {
+        "date": "2026-12-01",
+        "count": 5,
+        "level": 1,
+        "weekday": 2
+      },
+      {
+        "date": "2026-12-02",
+        "count": 5,
+        "level": 1,
+        "weekday": 3
+      },
+      {
+        "date": "2026-12-03",
+        "count": 41,
+        "level": 3,
+        "weekday": 4
+      },
+      {
+        "date": "2026-12-04",
+        "count": 4,
+        "level": 1,
+        "weekday": 5
+      },
+      {
+        "date": "2026-12-05",
+        "count": 3,
+        "level": 1,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-12-06",
+        "count": 7,
+        "level": 1,
+        "weekday": 0
+      },
+      {
+        "date": "2026-12-07",
+        "count": 8,
+        "level": 1,
+        "weekday": 1
+      },
+      {
+        "date": "2026-12-08",
+        "count": 3,
+        "level": 1,
+        "weekday": 2
+      },
+      {
+        "date": "2026-12-09",
+        "count": 9,
+        "level": 1,
+        "weekday": 3
+      },
+      {
+        "date": "2026-12-10",
+        "count": 13,
+        "level": 1,
+        "weekday": 4
+      },
+      {
+        "date": "2026-12-11",
+        "count": 28,
+        "level": 2,
+        "weekday": 5
+      },
+      {
+        "date": "2026-12-12",
+        "count": 6,
+        "level": 1,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-12-13",
+        "count": 10,
+        "level": 1,
+        "weekday": 0
+      },
+      {
+        "date": "2026-12-14",
+        "count": 2,
+        "level": 1,
+        "weekday": 1
+      },
+      {
+        "date": "2026-12-15",
+        "count": 20,
+        "level": 2,
+        "weekday": 2
+      },
+      {
+        "date": "2026-12-16",
+        "count": 18,
+        "level": 1,
+        "weekday": 3
+      },
+      {
+        "date": "2026-12-17",
+        "count": 6,
+        "level": 1,
+        "weekday": 4
+      },
+      {
+        "date": "2026-12-18",
+        "count": 11,
+        "level": 1,
+        "weekday": 5
+      },
+      {
+        "date": "2026-12-19",
+        "count": 17,
+        "level": 1,
+        "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-12-20",
+        "count": 19,
+        "level": 2,
+        "weekday": 0
+      },
+      {
+        "date": "2026-12-21",
+        "count": 49,
+        "level": 3,
+        "weekday": 1
+      },
+      {
+        "date": "2026-12-22",
+        "count": 28,
+        "level": 2,
+        "weekday": 2
+      },
+      {
+        "date": "2026-12-23",
+        "count": 14,
+        "level": 1,
+        "weekday": 3
+      },
+      {
+        "date": "2026-12-24",
+        "count": 21,
+        "level": 2,
+        "weekday": 4
+      },
+      {
+        "date": "2026-12-25",
+        "count": 72,
+        "level": 4,
+        "weekday": 5
+      },
+      {
+        "date": "2026-12-26",
+        "count": 5,
+        "level": 1,
+        "weekday": 6
+      }
+    ]
+  ],
+  "lastYearTotal": 955,
+  "yearTotal": 955,
+  "allTimeTotal": 9866,
+  "totals": {
+    "commits": 526,
+    "pullRequests": 556,
+    "issues": 204,
+    "reviews": 11,
+    "stars": 29,
+    "forks": 10,
+    "privateContributions": 1
+  },
+  "languages": [
+    {
+      "name": "Go",
+      "color": "#00ADD8",
+      "bytes": 1760375
+    },
+    {
+      "name": "Python",
+      "color": "#3572A5",
+      "bytes": 1006033
+    },
+    {
+      "name": "Rust",
+      "color": "#dea584",
+      "bytes": 653551
+    },
+    {
+      "name": "JavaScript",
+      "color": "#f1e05a",
+      "bytes": 144146
+    },
+    {
+      "name": "TypeScript",
+      "color": "#3178c6",
+      "bytes": 104187
+    },
+    {
+      "name": "Assembly",
+      "color": "#6E4C13",
+      "bytes": 85994
+    },
+    {
+      "name": "Shell",
+      "color": "#89e051",
+      "bytes": 65904
+    },
+    {
+      "name": "HTML",
+      "color": "#e34c26",
+      "bytes": 19686
+    },
+    {
+      "name": "Vue",
+      "color": "#41b883",
+      "bytes": 9393
+    },
+    {
+      "name": "jq",
+      "color": "#c7254e",
+      "bytes": 9184
+    },
+    {
+      "name": "Makefile",
+      "color": "#427819",
+      "bytes": 5630
+    },
+    {
+      "name": "Dockerfile",
+      "color": "#384d54",
+      "bytes": 5257
+    },
+    {
+      "name": "Objective-C",
+      "color": "#438eff",
+      "bytes": 4984
+    },
+    {
+      "name": "Awk",
+      "color": "#c30e9b",
+      "bytes": 3232
+    },
+    {
+      "name": "Ruby",
+      "color": "#701516",
+      "bytes": 2595
+    },
+    {
+      "name": "Java",
+      "color": "#b07219",
+      "bytes": 2279
+    },
+    {
+      "name": "CSS",
+      "color": "#663399",
+      "bytes": 1244
+    },
+    {
+      "name": "HCL",
+      "color": "#844FBA",
+      "bytes": 900
+    },
+    {
+      "name": "Mako",
+      "color": "#7e858d",
+      "bytes": 494
+    }
+  ],
+  "projects": [
+    {
+      "name": "godownload",
+      "owner": "saromanov",
+      "description": "Download files as in wget :file_folder:",
+      "url": "https://github.com/saromanov/godownload",
+      "stars": 8,
+      "forks": 2,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      }
+    },
+    {
+      "name": "boosting",
+      "owner": "saromanov",
+      "description": "Implementation of boosting algorithms",
+      "url": "https://github.com/saromanov/boosting",
+      "stars": 2,
+      "forks": 0,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      }
+    },
+    {
+      "name": "goemits",
+      "owner": "saromanov",
+      "description": "Event emitter backed by Redis pub/sub and Streams: patterns, at-least-once delivery, typed handlers",
+      "url": "https://github.com/saromanov/goemits",
+      "stars": 4,
+      "forks": 1,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      }
+    },
+    {
+      "name": "clickhouse-metrics",
+      "owner": "saromanov",
+      "description": "Using Clickhouse as metric storage",
+      "url": "https://github.com/saromanov/clickhouse-metrics",
+      "stars": 1,
+      "forks": 0,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      }
+    },
+    {
+      "name": "lightstore",
+      "owner": "saromanov",
+      "description": "Key-Value Store :zap:",
+      "url": "https://github.com/saromanov/lightstore",
+      "stars": 1,
+      "forks": 0,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      }
+    },
+    {
+      "name": "geochat",
+      "owner": "saromanov",
+      "description": "Locations based chat app",
+      "url": "https://github.com/saromanov/geochat",
+      "stars": 2,
+      "forks": 0,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      }
+    }
+  ],
+  "repos": [
+    {
+      "name": "tadash",
+      "description": "A feed of short terminal demos: see what a tool does before you see its name",
+      "url": "https://github.com/saromanov/tadash",
+      "stars": 0,
+      "language": {
+        "name": "Rust",
+        "color": "#dea584"
+      },
+      "createdAt": "2026-12-24T19:36:51Z",
+      "pushedAt": "2026-12-26T05:42:37Z"
+    },
+    {
+      "name": "unlucky-agent",
+      "description": "Reproducible crash-test bench for AI agent rollback tools",
+      "url": "https://github.com/saromanov/unlucky-agent",
+      "stars": 0,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2026-11-20T09:43:22Z",
+      "pushedAt": "2026-12-25T17:14:04Z"
+    },
+    {
+      "name": "awesome-anything",
+      "description": "A curated list of popular *-anything projects with 1,000+ GitHub stars",
+      "url": "https://github.com/saromanov/awesome-anything",
+      "stars": 1,
+      "language": null,
+      "createdAt": "2026-12-18T14:07:26Z",
+      "pushedAt": "2026-12-25T11:38:38Z"
+    },
+    {
+      "name": "saromanov",
+      "description": "GitHub profile",
+      "url": "https://github.com/saromanov/saromanov",
+      "stars": 0,
+      "language": null,
+      "createdAt": "2026-10-28T14:13:44Z",
+      "pushedAt": "2026-12-25T09:11:53Z"
+    },
+    {
+      "name": "openfd",
+      "description": "lsof that answers instantly - a fast, streaming file-descriptor scanner for Linux (proc + netlink), with human-readable output",
+      "url": "https://github.com/saromanov/openfd",
+      "stars": 3,
+      "language": {
+        "name": "Rust",
+        "color": "#dea584"
+      },
+      "createdAt": "2026-11-01T06:54:47Z",
+      "pushedAt": "2026-12-25T06:52:28Z"
+    },
+    {
+      "name": "homebrew-tap",
+      "description": "Homebrew tap: godownload and other tools",
+      "url": "https://github.com/saromanov/homebrew-tap",
+      "stars": 0,
+      "language": {
+        "name": "Ruby",
+        "color": "#701516"
+      },
+      "createdAt": "2026-10-29T05:47:20Z",
+      "pushedAt": "2026-12-25T06:45:37Z"
+    },
+    {
+      "name": "rattle-coverage",
+      "description": "Draft JSON Schema and CI examples for verification coverage and mutation testing in Rattle",
+      "url": "https://github.com/saromanov/rattle-coverage",
+      "stars": 0,
+      "language": {
+        "name": "Shell",
+        "color": "#89e051"
+      },
+      "createdAt": "2026-12-20T18:26:27Z",
+      "pushedAt": "2026-12-24T18:56:20Z"
+    },
+    {
+      "name": "virtudoc",
+      "description": "Local documentation server for AI agents: SQLite FTS5 index, MCP tools, fully offline",
+      "url": "https://github.com/saromanov/virtudoc",
+      "stars": 3,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "createdAt": "2026-11-13T11:46:53Z",
+      "pushedAt": "2026-12-23T05:35:21Z"
+    },
+    {
+      "name": "rattle-experiments",
+      "description": "HTTP/1.1 router and server in Rattle with benchmarks vs Go and Rust routers",
+      "url": "https://github.com/saromanov/rattle-experiments",
+      "stars": 0,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2026-12-19T11:50:40Z",
+      "pushedAt": "2026-12-22T09:38:27Z"
+    },
+    {
+      "name": "ratwc",
+      "description": "High-performance wc implementation in Rattle with SIMD acceleration, parallel file processing and a formally verified SIMD matching kernel.",
+      "url": "https://github.com/saromanov/ratwc",
+      "stars": 1,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "createdAt": "2026-12-20T17:42:47Z",
+      "pushedAt": "2026-12-22T09:32:47Z"
+    },
+    {
+      "name": "ratgrep",
+      "description": "ripgrep-compatible file search tool written in Rattle",
+      "url": "https://github.com/saromanov/ratgrep",
+      "stars": 1,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "createdAt": "2026-12-20T13:36:02Z",
+      "pushedAt": "2026-12-22T09:13:59Z"
+    },
+    {
+      "name": "rattle-matmul",
+      "description": "Proved i32 matrix multiplication in Rattle with AnTT loop invariants, AVX2 disassembly and benchmarks",
+      "url": "https://github.com/saromanov/rattle-matmul",
+      "stars": 0,
+      "language": {
+        "name": "Assembly",
+        "color": "#6E4C13"
+      },
+      "createdAt": "2026-12-19T11:34:43Z",
+      "pushedAt": "2026-12-19T11:35:22Z"
+    },
+    {
+      "name": "textcheck",
+      "description": "Streaming UTF-8 diagnostics in Rattle, Rust and Go with verified transition contracts and reproducible benchmarks",
+      "url": "https://github.com/saromanov/textcheck",
+      "stars": 0,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "createdAt": "2026-12-19T07:49:01Z",
+      "pushedAt": "2026-12-19T07:58:17Z"
+    },
+    {
+      "name": "smidprom",
+      "description": "Fast Go parser for Prometheus text and OpenMetrics 1.0 with optional AVX2 and AVX-512 acceleration.",
+      "url": "https://github.com/saromanov/smidprom",
+      "stars": 1,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2026-12-16T06:53:10Z",
+      "pushedAt": "2026-12-16T07:58:38Z"
+    },
+    {
+      "name": "simdantic",
+      "description": "Sum, Dot, Mean built on Go 1.27 stdlib simd package, with cblas comparison via purego",
+      "url": "https://github.com/saromanov/simdantic",
+      "stars": 0,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2026-12-14T14:41:19Z",
+      "pushedAt": "2026-12-14T14:51:07Z"
+    },
+    {
+      "name": "logrus-loki-hook",
+      "description": "Fast, reliable Loki hook for logrus and log/slog — native /loki/api/v1/push client with batching, retries, sampling, metrics and a durable disk buffer",
+      "url": "https://github.com/saromanov/logrus-loki-hook",
+      "stars": 1,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2019-12-28T19:11:08Z",
+      "pushedAt": "2026-12-08T01:33:23Z"
+    },
+    {
+      "name": "goemits",
+      "description": "Event emitter backed by Redis pub/sub and Streams: patterns, at-least-once delivery, typed handlers",
+      "url": "https://github.com/saromanov/goemits",
+      "stars": 4,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2015-06-24T17:15:14Z",
+      "pushedAt": "2026-12-06T17:27:42Z"
+    },
+    {
+      "name": "etharness",
+      "description": "Client-side invariant checker for etcd: CAS writes, linearizable/serializable reads, watch gap and progress-notify checks under faults",
+      "url": "https://github.com/saromanov/etharness",
+      "stars": 0,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2026-12-03T14:59:51Z",
+      "pushedAt": "2026-12-03T15:01:36Z"
+    },
+    {
+      "name": "otelcat",
+      "description": "kcat for OpenTelemetry: receive, capture and replay OTLP from the command line",
+      "url": "https://github.com/saromanov/otelcat",
+      "stars": 0,
+      "language": {
+        "name": "Rust",
+        "color": "#dea584"
+      },
+      "createdAt": "2026-10-28T07:16:35Z",
+      "pushedAt": "2026-12-02T05:13:37Z"
+    },
+    {
+      "name": "godownload",
+      "description": "Download files as in wget :file_folder:",
+      "url": "https://github.com/saromanov/godownload",
+      "stars": 8,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2015-07-27T22:52:18Z",
+      "pushedAt": "2026-11-22T20:56:47Z"
+    },
+    {
+      "name": "rabbitmq-clue",
+      "description": "Web UI for RabbitMQ operations the management UI cannot do: dead-letter replay, message inspection, payload forensics. Single Go binary.",
+      "url": "https://github.com/saromanov/rabbitmq-clue",
+      "stars": 1,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2026-10-25T10:58:28Z",
+      "pushedAt": "2026-11-22T18:52:52Z"
+    },
+    {
+      "name": "unlucky-smoke-test",
+      "description": "temporary credential check",
+      "url": "https://github.com/saromanov/unlucky-smoke-test",
+      "stars": 0,
+      "language": null,
+      "createdAt": "2026-11-19T18:55:44Z",
+      "pushedAt": "2026-11-19T18:55:50Z"
+    },
+    {
+      "name": "dizee",
+      "description": "Shrink JSON, logs and text before they hit your AI agent context window",
+      "url": "https://github.com/saromanov/dizee",
+      "stars": 0,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2026-11-06T12:17:20Z",
+      "pushedAt": "2026-11-14T06:55:41Z"
+    },
+    {
+      "name": "fastnum",
+      "description": "Fast fill and constant-value checks for int64/float64 slices in Go",
+      "url": "https://github.com/saromanov/fastnum",
+      "stars": 0,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2026-11-12T04:53:37Z",
+      "pushedAt": "2026-11-12T04:55:46Z"
+    },
+    {
+      "name": "zzcache",
+      "description": "Sharded in-memory key/value cache for Go with per-entry TTL, pluggable stores and per-shard locking",
+      "url": "https://github.com/saromanov/zzcache",
+      "stars": 0,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2019-03-10T12:33:47Z",
+      "pushedAt": "2026-11-05T05:10:23Z"
+    },
+    {
+      "name": "AI-interview-questions",
+      "description": "Interview questions for engineers in the era of AI agents: delegation, verification, security, release oversight, and team growth.",
+      "url": "https://github.com/saromanov/AI-interview-questions",
+      "stars": 0,
+      "language": null,
+      "createdAt": "2026-11-04T10:15:09Z",
+      "pushedAt": "2026-11-04T10:16:45Z"
+    },
+    {
+      "name": "jams",
+      "description": "Repository checker and returns quality stat",
+      "url": "https://github.com/saromanov/jams",
+      "stars": 0,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "createdAt": "2019-01-01T14:34:19Z",
+      "pushedAt": "2026-10-26T06:38:44Z"
+    },
+    {
+      "name": "papershome",
+      "description": "",
+      "url": "https://github.com/saromanov/papershome",
+      "stars": 0,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "createdAt": "2015-12-04T17:28:28Z",
+      "pushedAt": "2026-02-08T11:18:42Z"
+    },
+    {
+      "name": "metropolisjs",
+      "description": "",
+      "url": "https://github.com/saromanov/metropolisjs",
+      "stars": 0,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "createdAt": "2015-08-25T21:22:56Z",
+      "pushedAt": "2026-02-01T12:09:57Z"
+    },
+    {
+      "name": "wanglandau",
+      "description": "Implementation of Wang and Landau algorithm",
+      "url": "https://github.com/saromanov/wanglandau",
+      "stars": 0,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "createdAt": "2015-09-16T18:54:56Z",
+      "pushedAt": "2026-02-01T11:25:33Z"
+    },
+    {
+      "name": "slicesampling",
+      "description": "Implementation of Slice Sampling",
+      "url": "https://github.com/saromanov/slicesampling",
+      "stars": 0,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "createdAt": "2015-09-09T20:34:16Z",
+      "pushedAt": "2026-01-26T10:42:00Z"
+    },
+    {
+      "name": "drc",
+      "description": "Client for Docker Registry",
+      "url": "https://github.com/saromanov/drc",
+      "stars": 0,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "createdAt": "2018-10-20T16:32:25Z",
+      "pushedAt": "2026-01-12T10:22:28Z"
+    },
+    {
+      "name": "py-redis-monitoring",
+      "description": "Fun with MONITOR command from redis",
+      "url": "https://github.com/saromanov/py-redis-monitoring",
+      "stars": 1,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "createdAt": "2015-04-07T21:14:26Z",
+      "pushedAt": "2026-01-10T10:50:44Z"
+    },
+    {
+      "name": "goreo",
+      "description": "golang release tool",
+      "url": "https://github.com/saromanov/goreo",
+      "stars": 0,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2019-09-20T18:57:24Z",
+      "pushedAt": "2025-12-05T02:33:10Z"
+    },
+    {
+      "name": "notesapp",
+      "description": "Test application for note managing",
+      "url": "https://github.com/saromanov/notesapp",
+      "stars": 0,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2015-12-16T18:26:47Z",
+      "pushedAt": "2025-11-16T13:54:04Z"
+    },
+    {
+      "name": "twitter-posneg",
+      "description": "Streaming from twitter by hashtag and classify by positive or negative",
+      "url": "https://github.com/saromanov/twitter-posneg",
+      "stars": 0,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "createdAt": "2015-12-12T17:25:21Z",
+      "pushedAt": "2025-06-05T08:53:55Z"
+    },
+    {
+      "name": "socketio-advanced",
+      "description": "Some useful events for socket-io",
+      "url": "https://github.com/saromanov/socketio-advanced",
+      "stars": 0,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "createdAt": "2015-10-03T17:52:38Z",
+      "pushedAt": "2025-06-03T08:08:24Z"
+    },
+    {
+      "name": "redwatcher",
+      "description": "Store commands",
+      "url": "https://github.com/saromanov/redwatcher",
+      "stars": 0,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "createdAt": "2016-04-02T22:46:38Z",
+      "pushedAt": "2025-01-18T07:08:47Z"
+    },
+    {
+      "name": "osinfo",
+      "description": "Experiments with express framework",
+      "url": "https://github.com/saromanov/osinfo",
+      "stars": 0,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "createdAt": "2015-01-17T18:29:16Z",
+      "pushedAt": "2024-11-04T05:46:02Z"
+    },
+    {
+      "name": "event-registry-topics",
+      "description": "",
+      "url": "https://github.com/saromanov/event-registry-topics",
+      "stars": 0,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "createdAt": "2018-11-27T20:53:16Z",
+      "pushedAt": "2024-11-03T05:50:57Z"
+    },
+    {
+      "name": "rediskmeans",
+      "description": "KMeans clustering with Redis",
+      "url": "https://github.com/saromanov/rediskmeans",
+      "stars": 0,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "createdAt": "2015-06-09T17:06:18Z",
+      "pushedAt": "2024-07-10T05:12:22Z"
+    },
+    {
+      "name": "timetest",
+      "description": "timing test for your code",
+      "url": "https://github.com/saromanov/timetest",
+      "stars": 0,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "createdAt": "2015-05-25T21:27:11Z",
+      "pushedAt": "2024-07-10T04:17:09Z"
+    },
+    {
+      "name": "etcdq",
+      "description": "ETCD client with q",
+      "url": "https://github.com/saromanov/etcdq",
+      "stars": 1,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "createdAt": "2015-09-12T21:34:57Z",
+      "pushedAt": "2024-07-03T04:52:52Z"
+    },
+    {
+      "name": "scikit-json",
+      "description": "Construct scikit-learn models without programming.",
+      "url": "https://github.com/saromanov/scikit-json",
+      "stars": 1,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "createdAt": "2015-05-17T17:54:35Z",
+      "pushedAt": "2024-06-08T04:30:44Z"
+    },
+    {
+      "name": "node-pg-restify",
+      "description": "PostgreSQL with REST API",
+      "url": "https://github.com/saromanov/node-pg-restify",
+      "stars": 0,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "createdAt": "2015-12-01T19:41:10Z",
+      "pushedAt": "2023-11-30T15:07:08Z"
+    },
+    {
+      "name": "gh-popular-words",
+      "description": "Show popular words from descriptions of user repositories",
+      "url": "https://github.com/saromanov/gh-popular-words",
+      "stars": 0,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "createdAt": "2015-06-03T09:52:11Z",
+      "pushedAt": "2023-06-22T02:04:33Z"
+    },
+    {
+      "name": "rka",
+      "description": "Implementation of Rabin-Karp algorithm",
+      "url": "https://github.com/saromanov/rka",
+      "stars": 0,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "createdAt": "2015-07-13T17:32:13Z",
+      "pushedAt": "2023-06-21T16:42:57Z"
+    },
+    {
+      "name": "funfs",
+      "description": "Toy filesystem based on FUSE",
+      "url": "https://github.com/saromanov/funfs",
+      "stars": 0,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "createdAt": "2015-07-09T21:09:56Z",
+      "pushedAt": "2023-06-21T00:08:52Z"
+    },
+    {
+      "name": "appro",
+      "description": "Fuzzy search",
+      "url": "https://github.com/saromanov/appro",
+      "stars": 0,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "createdAt": "2015-07-19T14:01:23Z",
+      "pushedAt": "2023-06-20T19:22:16Z"
+    },
+    {
+      "name": "gwc",
+      "description": "wc implementation on Go",
+      "url": "https://github.com/saromanov/gwc",
+      "stars": 0,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2023-02-05T16:53:06Z",
+      "pushedAt": "2023-04-02T10:39:51Z"
+    },
+    {
+      "name": "epit",
+      "description": "Manage of configurations",
+      "url": "https://github.com/saromanov/epit",
+      "stars": 0,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2020-05-10T19:45:30Z",
+      "pushedAt": "2023-03-30T12:48:39Z"
+    },
+    {
+      "name": "gorabbitmq",
+      "description": "Library for rabbitmq",
+      "url": "https://github.com/saromanov/gorabbitmq",
+      "stars": 0,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2022-11-22T15:55:34Z",
+      "pushedAt": "2023-02-05T15:15:16Z"
+    },
+    {
+      "name": "telereminder",
+      "description": "Reminder bot for Telegram",
+      "url": "https://github.com/saromanov/telereminder",
+      "stars": 0,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "createdAt": "2020-01-06T14:05:18Z",
+      "pushedAt": "2023-01-06T03:08:11Z"
+    },
+    {
+      "name": "fastrand",
+      "description": "Fast generator of random numbers",
+      "url": "https://github.com/saromanov/fastrand",
+      "stars": 0,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "createdAt": "2020-04-07T19:20:56Z",
+      "pushedAt": "2022-12-30T20:14:10Z"
+    },
+    {
+      "name": "node-cron-simplify",
+      "description": "Simplification of cron jobs",
+      "url": "https://github.com/saromanov/node-cron-simplify",
+      "stars": 0,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "createdAt": "2020-01-07T18:04:20Z",
+      "pushedAt": "2022-12-30T19:27:10Z"
+    },
+    {
+      "name": "headbanger",
+      "description": "git client on web",
+      "url": "https://github.com/saromanov/headbanger",
+      "stars": 0,
+      "language": {
+        "name": "Vue",
+        "color": "#41b883"
+      },
+      "createdAt": "2020-06-27T16:13:07Z",
+      "pushedAt": "2022-12-13T04:22:51Z"
+    },
+    {
+      "name": "geochat-frontend",
+      "description": "Frontend for geochat app",
+      "url": "https://github.com/saromanov/geochat-frontend",
+      "stars": 0,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "createdAt": "2019-01-19T20:16:43Z",
+      "pushedAt": "2022-12-09T11:13:18Z"
+    },
+    {
+      "name": "pesto",
+      "description": "News aggregation and analysis ",
+      "url": "https://github.com/saromanov/pesto",
+      "stars": 0,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "createdAt": "2020-03-21T12:54:30Z",
+      "pushedAt": "2022-12-08T04:27:00Z"
+    },
+    {
+      "name": "jirello",
+      "description": "Extending trello features",
+      "url": "https://github.com/saromanov/jirello",
+      "stars": 0,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "createdAt": "2020-05-01T20:05:45Z",
+      "pushedAt": "2022-12-08T04:06:09Z"
+    },
+    {
+      "name": "geojson-rnd",
+      "description": "Generating of the random objects at GeoJSON",
+      "url": "https://github.com/saromanov/geojson-rnd",
+      "stars": 0,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "createdAt": "2020-02-28T11:10:07Z",
+      "pushedAt": "2022-12-05T10:49:52Z"
+    },
+    {
+      "name": "latency",
+      "description": "Proxy with latency",
+      "url": "https://github.com/saromanov/latency",
+      "stars": 0,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2022-07-31T12:23:08Z",
+      "pushedAt": "2022-12-03T06:16:36Z"
+    },
+    {
+      "name": "batalgorithm",
+      "description": "",
+      "url": "https://github.com/saromanov/batalgorithm",
+      "stars": 0,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "createdAt": "2015-10-11T18:36:05Z",
+      "pushedAt": "2022-10-05T22:14:47Z"
+    },
+    {
+      "name": "bdp",
+      "description": "Implementation of Birth-death process",
+      "url": "https://github.com/saromanov/bdp",
+      "stars": 0,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "createdAt": "2015-08-04T17:19:59Z",
+      "pushedAt": "2022-10-05T22:06:16Z"
+    },
+    {
+      "name": "graddes",
+      "description": "Implementation of gradient descent",
+      "url": "https://github.com/saromanov/graddes",
+      "stars": 0,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "createdAt": "2015-07-06T21:42:04Z",
+      "pushedAt": "2022-10-05T21:13:41Z"
+    },
+    {
+      "name": "textsimilarity",
+      "description": "Percent of similarity between texts",
+      "url": "https://github.com/saromanov/textsimilarity",
+      "stars": 0,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "createdAt": "2015-06-07T08:57:56Z",
+      "pushedAt": "2022-10-05T17:38:48Z"
+    },
+    {
+      "name": "rsampling",
+      "description": "Rejection sampling",
+      "url": "https://github.com/saromanov/rsampling",
+      "stars": 0,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "createdAt": "2015-08-02T09:38:33Z",
+      "pushedAt": "2022-10-05T16:41:07Z"
+    },
+    {
+      "name": "knowledge",
+      "description": "Simple knowledge base",
+      "url": "https://github.com/saromanov/knowledge",
+      "stars": 1,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2022-01-30T10:21:45Z",
+      "pushedAt": "2022-07-24T18:18:41Z"
+    },
+    {
+      "name": "generic-cache",
+      "description": "Test implementation of cache on generics",
+      "url": "https://github.com/saromanov/generic-cache",
+      "stars": 0,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2022-05-22T11:41:41Z",
+      "pushedAt": "2022-06-05T08:37:57Z"
+    },
+    {
+      "name": "recoo",
+      "description": "",
+      "url": "https://github.com/saromanov/recoo",
+      "stars": 1,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2020-10-31T18:33:28Z",
+      "pushedAt": "2022-05-20T18:50:34Z"
+    },
+    {
+      "name": "streambuilda",
+      "description": "",
+      "url": "https://github.com/saromanov/streambuilda",
+      "stars": 0,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "createdAt": "2014-07-03T17:55:27Z",
+      "pushedAt": "2022-04-07T16:18:51Z"
+    },
+    {
+      "name": "pypgstat",
+      "description": "PG metris",
+      "url": "https://github.com/saromanov/pypgstat",
+      "stars": 0,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "createdAt": "2020-03-27T18:41:28Z",
+      "pushedAt": "2022-01-29T17:53:33Z"
+    },
+    {
+      "name": "kigo",
+      "description": "",
+      "url": "https://github.com/saromanov/kigo",
+      "stars": 0,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2022-01-06T15:29:35Z",
+      "pushedAt": "2022-01-25T16:32:48Z"
+    },
+    {
+      "name": "go-blockchain-fun",
+      "description": "Experiments with blockchain",
+      "url": "https://github.com/saromanov/go-blockchain-fun",
+      "stars": 0,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2021-12-28T15:45:14Z",
+      "pushedAt": "2022-01-09T12:45:56Z"
+    },
+    {
+      "name": "chist",
+      "description": "",
+      "url": "https://github.com/saromanov/chist",
+      "stars": 0,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2021-02-28T11:18:57Z",
+      "pushedAt": "2021-12-14T15:46:39Z"
+    },
+    {
+      "name": "pca",
+      "description": "Dimension reduction (PCA)",
+      "url": "https://github.com/saromanov/pca",
+      "stars": 0,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "createdAt": "2021-10-02T17:06:32Z",
+      "pushedAt": "2021-10-02T17:30:55Z"
+    },
+    {
+      "name": "vicache",
+      "description": "In-memory cache",
+      "url": "https://github.com/saromanov/vicache",
+      "stars": 0,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2021-05-07T08:07:25Z",
+      "pushedAt": "2021-10-02T16:46:32Z"
+    },
+    {
+      "name": "disbad",
+      "description": "Distributed Badger storage",
+      "url": "https://github.com/saromanov/disbad",
+      "stars": 0,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2021-06-18T19:43:24Z",
+      "pushedAt": "2021-09-28T15:52:04Z"
+    },
+    {
+      "name": "secreto",
+      "description": "Store of secrets",
+      "url": "https://github.com/saromanov/secreto",
+      "stars": 0,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2021-05-26T18:58:06Z",
+      "pushedAt": "2021-09-25T17:34:52Z"
+    },
+    {
+      "name": "wchanges",
+      "description": "Tracking changes on web pages",
+      "url": "https://github.com/saromanov/wchanges",
+      "stars": 0,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "createdAt": "2015-05-27T17:26:20Z",
+      "pushedAt": "2021-09-13T02:27:30Z"
+    },
+    {
+      "name": "ormatic",
+      "description": "ORM for relation databases",
+      "url": "https://github.com/saromanov/ormatic",
+      "stars": 0,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2021-03-07T08:28:47Z",
+      "pushedAt": "2021-05-22T15:51:12Z"
+    },
+    {
+      "name": "rabbitmq-rpc",
+      "description": "RPC over RabbitMQ",
+      "url": "https://github.com/saromanov/rabbitmq-rpc",
+      "stars": 0,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2021-04-04T15:01:04Z",
+      "pushedAt": "2021-04-26T10:40:39Z"
+    },
+    {
+      "name": "changelog",
+      "description": "Making change logs based on git commits",
+      "url": "https://github.com/saromanov/changelog",
+      "stars": 0,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2020-05-16T19:24:57Z",
+      "pushedAt": "2021-02-28T08:58:30Z"
+    },
+    {
+      "name": "starter",
+      "description": "Starter repo for Go projects",
+      "url": "https://github.com/saromanov/starter",
+      "stars": 0,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2020-01-11T20:41:26Z",
+      "pushedAt": "2021-02-14T07:59:43Z"
+    },
+    {
+      "name": "plotter",
+      "description": "",
+      "url": "https://github.com/saromanov/plotter",
+      "stars": 0,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2020-06-27T15:01:16Z",
+      "pushedAt": "2021-01-31T11:00:22Z"
+    },
+    {
+      "name": "heartbeat",
+      "description": "",
+      "url": "https://github.com/saromanov/heartbeat",
+      "stars": 0,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2016-03-19T10:26:13Z",
+      "pushedAt": "2021-01-30T15:31:23Z"
+    },
+    {
+      "name": "mystery",
+      "description": "Managing of secrets",
+      "url": "https://github.com/saromanov/mystery",
+      "stars": 0,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2020-08-30T07:43:00Z",
+      "pushedAt": "2021-01-30T10:55:05Z"
+    },
+    {
+      "name": "diselfuel",
+      "description": "Automate of management and configuration",
+      "url": "https://github.com/saromanov/diselfuel",
+      "stars": 0,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2019-12-25T17:47:05Z",
+      "pushedAt": "2021-01-27T17:17:26Z"
+    },
+    {
+      "name": "imagediff",
+      "description": "Image difference tool",
+      "url": "https://github.com/saromanov/imagediff",
+      "stars": 0,
+      "language": {
+        "name": "Rust",
+        "color": "#dea584"
+      },
+      "createdAt": "2021-01-12T15:31:59Z",
+      "pushedAt": "2021-01-27T17:16:18Z"
+    },
+    {
+      "name": "builbo",
+      "description": "RPC framework",
+      "url": "https://github.com/saromanov/builbo",
+      "stars": 0,
+      "language": null,
+      "createdAt": "2021-01-13T18:11:01Z",
+      "pushedAt": "2021-01-13T18:11:03Z"
+    },
+    {
+      "name": "cat",
+      "description": "Implementation of the unix command cat in Rust",
+      "url": "https://github.com/saromanov/cat",
+      "stars": 0,
+      "language": {
+        "name": "Rust",
+        "color": "#dea584"
+      },
+      "createdAt": "2019-07-10T02:38:22Z",
+      "pushedAt": "2021-01-12T15:22:42Z"
+    },
+    {
+      "name": "configs",
+      "description": "My configuration files",
+      "url": "https://github.com/saromanov/configs",
+      "stars": 0,
+      "language": null,
+      "createdAt": "2020-01-11T20:01:55Z",
+      "pushedAt": "2021-01-10T15:03:21Z"
+    },
+    {
+      "name": "racl",
+      "description": "ACL in Rust",
+      "url": "https://github.com/saromanov/racl",
+      "stars": 0,
+      "language": {
+        "name": "Rust",
+        "color": "#dea584"
+      },
+      "createdAt": "2021-01-08T12:55:56Z",
+      "pushedAt": "2021-01-08T15:51:32Z"
+    },
+    {
+      "name": "sysmon",
+      "description": "Important system information in one command",
+      "url": "https://github.com/saromanov/sysmon",
+      "stars": 0,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "createdAt": "2020-12-26T18:50:04Z",
+      "pushedAt": "2021-01-06T12:59:50Z"
+    },
+    {
+      "name": "reverz",
+      "description": "Reverse proxy",
+      "url": "https://github.com/saromanov/reverz",
+      "stars": 0,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2020-12-19T15:52:44Z",
+      "pushedAt": "2020-12-30T18:33:00Z"
+    },
+    {
+      "name": "consistenthash",
+      "description": "Implementation of consistent hashing",
+      "url": "https://github.com/saromanov/consistenthash",
+      "stars": 0,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2020-12-14T15:37:39Z",
+      "pushedAt": "2020-12-18T18:59:48Z"
+    },
+    {
+      "name": "adadeltajs",
+      "description": "Implementation of Adadelta algorithm",
+      "url": "https://github.com/saromanov/adadeltajs",
+      "stars": 0,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "createdAt": "2015-08-22T22:15:25Z",
+      "pushedAt": "2020-10-13T22:57:48Z"
+    },
+    {
+      "name": "combinatorics",
+      "description": "Combinatorics algorithms",
+      "url": "https://github.com/saromanov/combinatorics",
+      "stars": 0,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "createdAt": "2020-06-20T17:42:32Z",
+      "pushedAt": "2020-10-04T10:40:38Z"
+    },
+    {
+      "name": "voodoo",
+      "description": "Stream processing library",
+      "url": "https://github.com/saromanov/voodoo",
+      "stars": 0,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2020-07-12T08:02:05Z",
+      "pushedAt": "2020-08-17T17:02:57Z"
+    },
+    {
+      "name": "re-orm",
+      "description": "Implementation of ORM for Redis",
+      "url": "https://github.com/saromanov/re-orm",
+      "stars": 0,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      },
+      "createdAt": "2020-02-17T12:22:48Z",
+      "pushedAt": "2020-08-05T13:40:50Z"
+    },
+    {
+      "name": "scripts",
+      "description": "Collections of my bash scripts and aliases",
+      "url": "https://github.com/saromanov/scripts",
+      "stars": 0,
+      "language": {
+        "name": "Shell",
+        "color": "#89e051"
+      },
+      "createdAt": "2020-06-07T08:44:45Z",
+      "pushedAt": "2020-06-07T13:17:56Z"
+    }
+  ],
+  "yearTotals": {
+    "2014": 390,
+    "2015": 2304,
+    "2016": 316,
+    "2017": 6,
+    "2018": 1056,
+    "2019": 2587,
+    "2020": 1561,
+    "2021": 289,
+    "2022": 227,
+    "2023": 57,
+    "2024": 79,
+    "2025": 39,
+    "2026": 955
+  },
+  "releases": [
+    {
+      "repo": "openfd",
+      "tag": "v0.4.0",
+      "name": "v0.4.0",
+      "url": "https://github.com/saromanov/openfd/releases/tag/v0.4.0",
+      "publishedAt": "2026-12-25T06:43:18Z"
+    },
+    {
+      "repo": "tadash",
+      "tag": "v0.1.0",
+      "name": "v0.1.0",
+      "url": "https://github.com/saromanov/tadash/releases/tag/v0.1.0",
+      "publishedAt": "2026-12-25T01:27:43Z"
+    },
+    {
+      "repo": "unlucky-agent",
+      "tag": "v0.4.0",
+      "name": "",
+      "url": "https://github.com/saromanov/unlucky-agent/releases/tag/v0.4.0",
+      "publishedAt": "2026-12-22T01:46:55Z"
+    },
+    {
+      "repo": "smidprom",
+      "tag": "v0.1.1",
+      "name": "v0.1.1",
+      "url": "https://github.com/saromanov/smidprom/releases/tag/v0.1.1",
+      "publishedAt": "2026-12-16T07:55:40Z"
+    },
+    {
+      "repo": "smidprom",
+      "tag": "v0.1.0",
+      "name": "v0.1.0",
+      "url": "https://github.com/saromanov/smidprom/releases/tag/v0.1.0",
+      "publishedAt": "2026-12-16T07:41:08Z"
+    },
+    {
+      "repo": "unlucky-agent",
+      "tag": "v0.3.0",
+      "name": "v0.3.0",
+      "url": "https://github.com/saromanov/unlucky-agent/releases/tag/v0.3.0",
+      "publishedAt": "2026-12-15T18:13:47Z"
+    },
+    {
+      "repo": "virtudoc",
+      "tag": "v0.4.0",
+      "name": "VirtuDoc 0.4.0",
+      "url": "https://github.com/saromanov/virtudoc/releases/tag/v0.4.0",
+      "publishedAt": "2026-12-15T12:33:45Z"
+    },
+    {
+      "repo": "virtudoc",
+      "tag": "v0.2.1",
+      "name": "v0.2.1 — lint fixes, version bump",
+      "url": "https://github.com/saromanov/virtudoc/releases/tag/v0.2.1",
+      "publishedAt": "2026-11-29T21:08:28Z"
+    },
+    {
+      "repo": "openfd",
+      "tag": "v0.3.1",
+      "name": "v0.3.1",
+      "url": "https://github.com/saromanov/openfd/releases/tag/v0.3.1",
+      "publishedAt": "2026-11-25T16:35:39Z"
+    },
+    {
+      "repo": "godownload",
+      "tag": "v2.1.1",
+      "name": "v2.1.1",
+      "url": "https://github.com/saromanov/godownload/releases/tag/v2.1.1",
+      "publishedAt": "2026-11-17T05:46:42Z"
+    },
+    {
+      "repo": "dizee",
+      "tag": "v0.1.0",
+      "name": "dizee v0.1.0",
+      "url": "https://github.com/saromanov/dizee/releases/tag/v0.1.0",
+      "publishedAt": "2026-11-10T05:50:41Z"
+    },
+    {
+      "repo": "zzcache",
+      "tag": "v0.1.0",
+      "name": "v0.1.0",
+      "url": "https://github.com/saromanov/zzcache/releases/tag/v0.1.0",
+      "publishedAt": "2026-11-05T05:10:29Z"
+    }
+  ],
+  "source": "graphql",
+  "generatedAt": "2026-12-26T08:46:58.373Z",
+  "events": [
+    {
+      "kind": "pr",
+      "repo": "monty",
+      "detail": "PR #1774 opened",
+      "time": "2026-12-26T05:38:32Z"
+    },
+    {
+      "kind": "fork",
+      "repo": "monty",
+      "detail": "forked",
+      "time": "2026-12-26T05:38:20Z"
+    },
+    {
+      "kind": "push",
+      "repo": "openfd",
+      "detail": "1 commit → master",
+      "time": "2026-12-24T19:24:01Z"
+    },
+    {
+      "kind": "push",
+      "repo": "rattle-coverage",
+      "detail": "1 commit → main",
+      "time": "2026-12-24T18:52:35Z"
+    },
+    {
+      "kind": "create",
+      "repo": "rattle",
+      "detail": "created branch http-charset",
+      "time": "2026-12-25T06:31:45Z"
+    },
+    {
+      "kind": "create",
+      "repo": "unlucky-agent",
+      "detail": "created branch claude-code-checks",
+      "time": "2026-12-25T08:14:17Z"
+    },
+    {
+      "kind": "review",
+      "repo": "fiber",
+      "detail": "reviewed PR #5146",
+      "time": "2026-12-25T20:37:00Z"
+    },
+    {
+      "kind": "create",
+      "repo": "openfd",
+      "detail": "created branch release/0.4.0",
+      "time": "2026-12-24T19:37:01Z"
+    },
+    {
+      "kind": "pr",
+      "repo": "rattle",
+      "detail": "PR #1967 merged",
+      "time": "2026-12-25T20:18:28Z"
+    },
+    {
+      "kind": "pr",
+      "repo": "rattle",
+      "detail": "PR #1960 merged",
+      "time": "2026-12-25T20:09:58Z"
+    }
+  ],
+  "commitHours": [
+    11,
+    15,
+    4,
+    10,
+    14,
+    10,
+    9,
+    3,
+    8,
+    3,
+    31,
+    22,
+    0,
+    0,
+    0,
+    0,
+    26,
+    20,
+    3,
+    3,
+    14,
+    37,
+    37,
+    14
+  ],
+  "weather": null,
+  "feeds": {}
+}
